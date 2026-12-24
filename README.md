@@ -111,8 +111,10 @@ curl -X DELETE http://localhost:5001/items/1
   docker compose logs -f flask-app
   ```
 - **Open an interactive MySQL shell:**
-  ```bash docker exec -it flask-mysql mysql -u root -prootpass studentdb
+  ```bash
+   docker exec -it flask-mysql mysql -u root -prootpass studentdb
   ```
 - **Select items from studentdb:**
-  ```docker exec -it flask-mysql mysql -u root -prootpass studentdb -e "select * from items;"
-  ```# flask-mysql-crud
+  ```bash
+  docker exec -it flask-mysql mysql -u root -prootpass studentdb -e "select * from items;"
+  ```
